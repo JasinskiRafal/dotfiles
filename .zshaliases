@@ -1,9 +1,11 @@
-if command -v exa &> /dev/null; then
+if command -v eza &> /dev/null; then
+  alias ls='eza'
+elif command -v exa &> /dev/null; then
   alias ls='exa'
-  alias la='exa -lah'
-  alias ll='exa -lh'
-  alias lt='exa -lTh'
-  alias lat='exa -laTh'
-  alias l='exa -l'
 fi
 
+alias la='ls -lah'
+alias ll='ls -lh'
+alias lt='ls -lTh'
+alias lat='ls -laTh'
+alias l='ls -l'

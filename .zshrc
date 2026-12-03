@@ -57,11 +57,8 @@ bindkey ";5D" ctrl-left-subword
 bindkey ";6C" forward-word
 bindkey ";6D" backward-word
 
-source "$HOME/.zshaliases"
 source "$HOME/.zshenv"
-
-# Cargo (Rust)
-. "$HOME/.cargo/env"
+source "$HOME/.zshaliases"
 
 # Starship
 eval "$(starship init zsh)"
