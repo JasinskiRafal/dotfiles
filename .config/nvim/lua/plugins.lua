@@ -15,6 +15,7 @@ require("plugins.nvim-nio")
 require("plugins.mason-nvim-dap")
 
 -- All plugins
+require("plugins.ascii-mermaid")
 require("plugins.blink-cmp")
 require("plugins.cmake")
 require("plugins.conform")
